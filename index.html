@@ -98,13 +98,13 @@ const projects=[
 [1,[45,43,44,42,41],"泰迪的願望","Teddy’s Wish","「Pop Punk Saved My Life」成了一袋鮮紅的點滴。從樂隊宣傳草圖到 T 恤，黑、白、紅三色貫穿畫面。","A red IV bag gives ‘Pop Punk Saved My Life’ a literal twist. Early sketches and T-shirt artwork for the band.","樂隊視覺設計","Band artwork"],
 [3,[60,62],"姜子牙與鐵木真","Jiang Ziya and Temüjin","一人身旁有狼，一人策虎而行。兩幅人物習作，借動物的姿態襯托人物的性格。","A wolf at one figure’s side, a tiger carrying the other. The animals give each portrait its own sense of movement.","人物速寫","Figure studies"],
 [3,[67,68],"兩扇門","Two Doors","一扇畫給母親，一扇畫給朋友。直接在門上作畫，分別用了油性和酒精麥克筆。","One door for my mother, another for a friend. I drew directly on the doors, using oil-based markers on one and alcohol-based markers on the other.","麥克筆繪畫","Marker drawings"]]
-let en=0,filter=0,active=0,pos=0,line=0
+let en=Number(new URLSearchParams(location.search).get('lang')==='en'),filter=0,active=0,pos=0,line=0
 const t=(z,e)=>en?e:z
 function draw(){
 const labels=[
 ['v','AI 短片','AI Shorts'],['w','插畫','Illustration'],['a','關於','About'],['lang','EN','繁中'],
-['locationLabel','香港   /   視覺創作','HONG KONG   /   VISUAL ARTIST'],
-['role','廣告插畫、角色設計與 AI 短片','Illustration, character design and AI short films.'],
+['locationLabel','香港   /   視覺創作','INK & MOTION'],
+['role','廣告插畫、角色設計與 AI 短片','I’m an illustrator based in Hong Kong. I draw storyboards, design characters and make AI short films.'],
 ['watchLabel','觀看 AI 短片','Watch AI short'],['filmHeading','AI 短片','AI Short Films'],
 ['filmTitle','中秋與國慶賀辭','Mid-Autumn Festival and National Day Greetings'],
 ['filmCredit','香港中文大學 · 1 分 23 秒','The Chinese University of Hong Kong · 1:23'],
@@ -115,7 +115,7 @@ const labels=[
 ['back','返回頁首 ↑','Back to top ↑'],
 ['bio','我在香港畫插畫，也創作 AI 短片。畫一幅跨頁，我喜歡在角落留一點細節，讓讀者第二次翻到這一頁時，還有新的發現。畫分鏡時，我想的卻是下一格可以省去甚麼。有時，人物只要轉一轉頭，故事就往前走了。','I’m Roger Cheung, a Hong Kong illustrator. I also make AI short films. When I draw a magazine spread, I like to leave something in a corner for the reader to find the second time around. With storyboards, I’m more interested in what I can leave out. Sometimes a turn of the head is enough to move the story along.']]
 for(const [id,z,e] of labels)$(id).textContent=t(z,e)
-document.title=t('張汝軍｜插畫與 AI 短片','Roger Cheung | Illustration and AI Short Films')
+document.title=t('張汝軍｜插畫與 AI 短片','Roger Cheung | Ink & Motion')
 $('film').title=$('filmTitle').textContent
 for(const [id,z,e] of [['close','關閉','Close'],['prev','上一幅','Previous image'],['next','下一幅','Next image'],['lang','切換至英文','Switch to Traditional Chinese']])$(id).setAttribute('aria-label',t(z,e))
 $('jump').textContent=t('瀏覽插畫 ↓','View illustrations ↓')
