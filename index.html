@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-HK"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roger Cheung 張汝軍 | Illustration</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--ink:#1c2129;--blue:#244ebd;--line:#d8d9da;--sm:clamp(14px,1.1vw,17px);--xs:clamp(12px,1vw,15px)}body{margin:auto;width:90%;max-width:1560px;color:var(--ink);font:var(--sm)/1.6 Arial,"PingFang HK",sans-serif}button,a{font:inherit;color:inherit;background:none;border:none;cursor:pointer;text-decoration:none;padding:0}button:hover,a:hover,[aria-pressed=true]{color:var(--blue)}header,nav,.row,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:1.6em}header{height:86px;border-bottom:1px solid var(--line)}.logo{font:italic bold 34px Georgia;letter-spacing:-3px}.dot{color:var(--blue)}nav{gap:2.6em}#lang{border-left:1px solid var(--line);padding-left:2em}main{display:grid;grid-template-columns:34% 66%;align-items:center;padding:4vw 0 3vw}h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(70px,7.7vw,136px)/.92 Georgia,'Times New Roman',serif;letter-spacing:-.065em}h1 i{font-weight:normal}h2{font-size:clamp(32px,3.6vw,62px);letter-spacing:-.045em}small{display:block;color:var(--blue);font:bold var(--xs) Arial;letter-spacing:.14em;margin-bottom:1.6em}.name{font-size:clamp(18px,1.65vw,30px);letter-spacing:.18em;margin:1.1em 0 .2em}.desc{color:#565961}.jump{display:inline-block;margin-top:2.6em;border-bottom:1px solid;padding-bottom:4px}.jump span{margin-left:22px}img{width:100%;display:block}#cover{width:100%;cursor:zoom-in;display:block}#hero{aspect-ratio:16/9;object-fit:contain}figcaption{margin-top:14px;font-size:var(--xs)}.switch{display:flex;gap:1em}.switch button{border-bottom:2px solid transparent}.switch [aria-pressed=true]{border-color:currentColor}section{padding:3vw 0 5vw;border-top:1px solid var(--line)}#tabs{display:flex;gap:2em}#tabs button[aria-pressed=true]{border-bottom:1px solid}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 2.2vw;margin-top:32px}.card{text-align:left;display:block}.preview{display:flex;aspect-ratio:1.46;overflow:hidden;background:#f5f4f1;align-items:center;justify-content:center}.preview img{height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .4s}.card:hover img{transform:scale(1.035)}.card strong{display:block;font-size:1.15em;margin:12px 0 2px}.card span,.sub{color:#61636a;font-size:var(--xs)}#about{display:grid;grid-template-columns:34% 1fr}#bio{max-width:680px;font-size:1.18em;line-height:1.9}footer{padding:24px 0;border-top:1px solid var(--line);font-size:var(--xs)}dialog{width:min(1100px,96%);max-width:96%;border:0;padding:24px;color:inherit}dialog::backdrop{background:#10131bd9}body:has(dialog[open]){overflow:hidden}#large{height:60vh;object-fit:contain;margin:18px auto;cursor:zoom-in}#large.zoom{height:auto;min-width:1100px;cursor:zoom-out}.viewer{overflow:auto;max-height:65vh}.controls{justify-content:center;margin-top:14px}.controls button,#close{font-size:26px;width:46px;height:46px;line-height:1;border:1px solid var(--line);border-radius:50%;flex-shrink:0}#detail{font-size:var(--sm);margin-top:12px}#title{font-size:1.28em}#count{font-variant-numeric:tabular-nums}
+@media(max-width:800px){header{height:66px}nav{gap:1.3em}#lang{padding-left:1em}main{display:flex;flex-direction:column;align-items:stretch;padding:32px 0}.intro{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 12px}small{grid-column:1/-1;margin-bottom:12px}h1{grid-row:2/4;font-size:clamp(52px,11vw,80px)}.name{margin:0;align-self:end}.desc{align-self:start;font-size:var(--xs)}.jump{display:none}figure{margin-top:24px}section{padding:28px 0}.row.heading{display:block}#tabs{margin-top:20px;gap:1.4em;flex-wrap:wrap}#grid{grid-template-columns:repeat(2,1fr);gap:24px 14px;margin-top:20px}#about{display:block}#bio{margin-top:22px;font-size:1em}dialog{padding:14px}#large{height:48vh}.card strong{font-size:1em}figcaption.row{gap:5px}.switch{gap:10px;flex-shrink:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
+<main><div class="intro"><small>ILLUSTRATOR &nbsp; / &nbsp; HONG KONG</small><h1>Roger<br><i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><a href="#work" class="jump" id="jump"></a></div>
+<figure><button id="cover"><img id="hero" src="art/a-004.jpg" alt="美林湖"></button><figcaption class="row"><span id="caption"></span><div class="switch"><button id="colour"></button><button id="ink"></button></div></figcaption></figure></main>
+<section id="work"><div class="row heading"><h2>Selected Works</h2><div id="tabs"></div></div><div id="grid"></div></section>
+<section id="about"><h2>About Roger</h2><p id="bio"></p></section>
+<footer><span>© Roger Cheung 張汝軍</span><a href="#top" id="back"></a></footer>
+<dialog id="modal" aria-labelledby="title"><div class="row"><b id="title"></b><button id="close" aria-label="Close">×</button></div><div class="viewer"><img id="large" alt=""></div><p id="detail"></p><div class="controls"><button id="prev" aria-label="Previous">←</button><span id="count"></span><button id="next" aria-label="Next">→</button></div></dialog>
+<script>
+const $=s=>document.getElementById(s),path=n=>'art/a-'+String(n).padStart(3,'0')+'.jpg'
+const projects=[
+[1,[4,3],'美林湖','The Lakeside','《美林湖》業主內刊專欄跨頁插畫。彩稿與線稿，A3。','A3 double-page illustration for a residents’ magazine, in colour and line.'],
+[2,[28,25,26,27],'十二戰紀','Seven Knights','遊戲宣傳海報概念設計。從人物草圖到群像構圖。','Game poster concept, from character sketches to the ensemble composition.'],
+[1,[5,7,9,11,13,15,17,19,21],'三隻小豬','The Three Little Pigs','為母嬰品牌廣告團隊重新演繹童話，透過九幅插畫串連故事。','A fairy tale retold in nine illustrations for a mother and baby brand’s advertising team.'],
+[2,[39,33,34,35,36,37,38,40],'遊戲人物設定','Character Studies','為遊戲開發團隊繪製的人物概念稿，探索服飾、姿態與道具。','Costume, gesture and prop studies for a game development team.'],
+[1,[46,47,48,49,50,51,52,53],'純果樂廣告分鏡','Tropicana Storyboards','為純果樂廣告團隊繪製的電視廣告分鏡。','Television commercial storyboards for the Tropicana advertising team.'],
+[3,[66,64,65],'送給朋友的畫','For Friends','送給朋友的私人創作。A4 紙上手繪，數碼後期。','Personal gifts for friends. Hand-drawn on A4 paper and finished digitally.'],
+[1,[54,56,58],'長隆動物園','Chimelong Zoo','動物園宣傳海報概念草圖。','Concept sketches for zoo campaign posters.'],
+[1,[23,24],'SK-II 宣傳概念','SK-II Campaign Studies','為廣告營運團隊繪製的宣傳物料概念稿。','Promotional material concepts for the advertising team.'],
+[2,[32,31,29,30],'遊戲周邊','Game Merchandise','為遊戲開發團隊設計的周邊產品圖案與草圖。','Artwork and preliminary sketches for game merchandise.'],
+[1,[45,43,44,42,41],'泰迪的願望','Teddy’s Wish','樂隊宣傳物料概念設計及服飾應用。','Promotional artwork concepts and T-shirt application for a band.'],
+[3,[60,62],'歷史人物','Historical Figures','姜子牙與鐵木真的人物概念草稿。','Character sketches of Jiang Ziya and Temüjin.'],
+[3,[67,68],'門上的畫','Drawings on Doors','為母親與朋友繪製的門上裝飾，分別使用油性及酒精麥克筆。','Two drawings on doors for my mother and a friend, using oil-based and alcohol markers.']]
+let en=0,filter=0,active=0,pos=0,line=0
+const t=(z,e)=>en?e:z
+function draw(){
+for(const [id,z,e] of [['w','作品','Work'],['a','關於我','About'],['lang','EN','繁中'],['role','商業插畫師・角色設計','Commercial Illustration & Character Design'],['caption','美林湖  /  雜誌跨頁插畫','The Lakeside  /  Editorial illustration'],['colour','彩稿','Colour'],['ink','線稿','Line'],['back','回到頂部 ↑','Back to top ↑'],['bio','我是張汝軍，香港插畫師。我的創作從紙筆開始，再以數碼上色和後期處理完成。為雜誌畫跨頁插圖時，我喜歡把小故事藏在風景裏；畫廣告分鏡時，我會用連續的動作和表情，讓故事在幾個鏡頭之間展開。','I’m Roger Cheung, a Hong Kong illustrator. I start on paper and finish digitally. In magazine spreads, I like to tuck small stories into the landscape. In commercial storyboards, I use gestures and expressions to carry a story from one frame to the next.']])$(id).textContent=t(z,e)
+$('jump').innerHTML=t('瀏覽作品','Explore work')+'<span>↓</span>'
+document.documentElement.lang=t('zh-HK','en')
+$('tabs').replaceChildren();$('grid').replaceChildren()
+;[t('全部','All'),t('商業插畫','Commercial'),t('遊戲設計','Games'),t('個人創作','Personal')].forEach((x,i)=>{let b=document.createElement('button');b.textContent=x;b.setAttribute('aria-pressed',filter===i);b.onclick=()=>{filter=i;draw()};$('tabs').append(b)})
+projects.forEach(([c,imgs,z,e],i)=>{if(filter&&filter!==c)return;let b=document.createElement('button');b.className='card';b.innerHTML='<div class="preview"><img loading="lazy" alt="" src="'+path(imgs[0])+'"></div><strong>'+t(z,e)+'</strong><span>'+t(e+' · '+imgs.length+' 幅',imgs.length+' images')+'</span>';b.onclick=()=>openArt(i,0);$('grid').append(b)})
+toggle(line)}
+function toggle(x){line=x;$('hero').src=path(x?3:4);$('colour').setAttribute('aria-pressed',!x);$('ink').setAttribute('aria-pressed',!!x);$('hero').alt=$('caption').textContent+' '+$(x?'ink':'colour').textContent}
+function show(n){let p=projects[active],imgs=p[1];pos=(n+imgs.length)%imgs.length;$('title').textContent=p[2+en];$('detail').textContent=p[4+en];$('large').className='';$('large').src=path(imgs[pos]);$('large').alt=p[2+en]+' '+(pos+1);$('count').textContent=(pos+1)+' / '+imgs.length}
+function openArt(i,n){active=i;show(n);$('modal').showModal();document.body.style.overflow='hidden'}
+$('modal').onclose=()=>document.body.style.overflow=''
+$('close').onclick=()=>$('modal').close();$('prev').onclick=()=>show(pos-1);$('next').onclick=()=>show(pos+1)
+$('modal').onkeydown=e=>{if(e.key==='ArrowLeft')show(pos-1);if(e.key==='ArrowRight')show(pos+1)}
+$('large').onclick=()=>$('large').classList.toggle('zoom')
+$('cover').onclick=()=>openArt(0,line);$('colour').onclick=()=>toggle(0);$('ink').onclick=()=>toggle(1);$('lang').onclick=()=>{en=1-en;draw()};draw()
+</script></html>
