@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-HK"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>張汝軍｜插畫與影像</title>
+<title>張汝軍｜插畫與 AI 短片</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;--ink:#1c2129;--blue:#244ebd;--line:#d8d9da;--sm:clamp(14px,1.1vw,17px);--xs:clamp(12px,1vw,15px)}body{margin:auto;width:90%;max-width:1560px;color:var(--ink);font:var(--sm)/1.6 Arial,"PingFang HK",sans-serif}button,a{font:inherit;color:inherit;background:none;border:none;cursor:pointer;text-decoration:none;padding:0}button:hover,a:hover,[aria-pressed=true]{color:var(--blue)}header,nav,.row,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:1.6em}header{height:86px;border-bottom:1px solid var(--line)}.logo{font:italic bold 34px Georgia;letter-spacing:-3px}.dot{color:var(--blue)}nav{gap:2.6em}#lang{border-left:1px solid var(--line);padding-left:2em}main{display:grid;grid-template-columns:34% 66%;align-items:center;padding:4vw 0 3vw}h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(70px,7.7vw,136px)/.92 Georgia,'Times New Roman',serif;letter-spacing:-.065em}h1 i{font-weight:normal}h2{font-size:clamp(32px,3.6vw,62px);letter-spacing:-.045em}small{display:block;color:var(--blue);font:bold var(--xs) Arial;letter-spacing:.14em;margin-bottom:1.6em}.name{font-size:clamp(18px,1.65vw,30px);letter-spacing:.18em;margin:1.1em 0 .2em}.desc{color:#565961}.jump{display:inline-block;margin-top:2.6em;border-bottom:1px solid;padding-bottom:4px}.jump span{margin-left:22px}img{width:100%;display:block}#cover{width:100%;cursor:zoom-in;display:block}#hero{aspect-ratio:16/9;object-fit:contain}figcaption{margin-top:14px;font-size:var(--xs)}.switch{display:flex;gap:1em}.switch button{border-bottom:2px solid transparent}.switch [aria-pressed=true]{border-color:currentColor}section{padding:3vw 0 5vw;border-top:1px solid var(--line)}#tabs{display:flex;gap:2em}#tabs button[aria-pressed=true]{border-bottom:1px solid}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 2.2vw;margin-top:32px}.card{text-align:left;display:block}.preview{display:flex;aspect-ratio:1.46;overflow:hidden;background:#f5f4f1;align-items:center;justify-content:center}.preview img{height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .4s}.card:hover img{transform:scale(1.035)}.card strong{display:block;font-size:1.15em;margin:12px 0 2px}.card span,.sub{color:#61636a;font-size:var(--xs)}#about{display:grid;grid-template-columns:34% 1fr}#bio{max-width:680px;font-size:1.18em;line-height:1.9}footer{padding:24px 0;border-top:1px solid var(--line);font-size:var(--xs)}dialog{width:min(1100px,96%);max-width:96%;border:0;padding:24px;color:inherit}dialog::backdrop{background:#10131bd9}body:has(dialog[open]){overflow:hidden}#large{height:60vh;object-fit:contain;margin:18px auto;cursor:zoom-in}#large.zoom{height:auto;min-width:1100px;cursor:zoom-out}.viewer{overflow:auto;max-height:65vh}.controls{justify-content:center;margin-top:14px}.controls button,#close{font-size:26px;width:46px;height:46px;line-height:1;border:1px solid var(--line);border-radius:50%;flex-shrink:0}#detail{font-size:var(--sm);margin-top:12px}#title{font-size:1.28em}#count{font-variant-numeric:tabular-nums}
 @media(max-width:800px){header{height:66px}nav{gap:1.3em}#lang{padding-left:1em}main{display:flex;flex-direction:column;align-items:stretch;padding:32px 0}.intro{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 12px}small{grid-column:1/-1;margin-bottom:12px}h1{grid-row:2/4;font-size:clamp(52px,11vw,80px)}.name{margin:0;align-self:end}.desc{align-self:start;font-size:var(--xs)}.jump{display:none}figure{margin-top:24px}section{padding:28px 0}.row.heading{display:block}#tabs{margin-top:20px;gap:1.4em;flex-wrap:wrap}#grid{grid-template-columns:repeat(2,1fr);gap:24px 14px;margin-top:20px}#about{display:block}#bio{margin-top:22px;font-size:1em}dialog{padding:14px}#large{height:48vh}.card strong{font-size:1em}figcaption.row{gap:5px}.switch{gap:10px;flex-shrink:0}}
@@ -25,12 +25,13 @@ html[lang="zh-HK"] #bio{max-width:29em;line-height:2}
 .desc{max-width:27ch;text-wrap:balance}
 @media(max-width:800px){nav{gap:10px}#video h3{margin-top:.9em}#about h2{margin-bottom:15px}}
 @media(max-width:385px){nav{font-size:12px}#v{font-size:inherit}#lang{padding-left:7px}.switch{gap:7px}}
+@media(max-width:360px){nav{gap:7px}header{gap:5px}.logo{font-size:29px}#lang{padding-left:6px}}
 </style>
-<header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#video" id="v">影片</a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
-<main><div class="intro"><small id="locationLabel">香港插畫師</small><h1>Roger<br><i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><a id="watch" href="https://www.linkedin.com/posts/irwinking_cuhk-cuhk2026-aiineducation-ugcPost-7509147994957484032-Cz08/" target="_blank" rel="noopener noreferrer"><span id="watchLabel">觀看影片</span><small>01:23 ↗</small></a><a href="#work" class="jump" id="jump"></a></div>
+<header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#video" id="v">AI 短片</a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
+<main><div class="intro"><small id="locationLabel">香港插畫師</small><h1>Roger<br><i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><a id="watch" href="https://www.linkedin.com/posts/irwinking_cuhk-cuhk2026-aiineducation-ugcPost-7509147994957484032-Cz08/" target="_blank" rel="noopener noreferrer"><span id="watchLabel">觀看 AI 短片</span><small>01:23 ↗</small></a><a href="#work" class="jump" id="jump"></a></div>
 <figure><button id="cover"><img id="hero" src="art/a-004.jpg" alt="美林湖"></button><figcaption class="row"><span id="caption"></span><div class="switch"><button id="colour"></button><button id="ink"></button></div></figcaption></figure></main>
 <section id="video" aria-labelledby="filmHeading">
-<article><h2 id="filmHeading">影片</h2>
+<article><h2 id="filmHeading">AI 短片</h2>
 <h3 id="filmTitle">中秋與國慶賀辭</h3>
 <p class="sub" id="filmCredit">香港中文大學 · 1 分 23 秒</p>
 <a id="original" href="https://lnkd.in/p/gwZCpezF" target="_blank" rel="noopener noreferrer">查看 Irwin King 的 LinkedIn 原帖 ↗</a></article>
@@ -59,10 +60,10 @@ let en=0,filter=0,active=0,pos=0,line=0
 const t=(z,e)=>en?e:z
 function draw(){
 const labels=[
-['v','影片','Film'],['w','插畫','Illustration'],['a','關於','About'],['lang','EN','繁中'],
+['v','AI 短片','AI Shorts'],['w','插畫','Illustration'],['a','關於','About'],['lang','EN','繁中'],
 ['locationLabel','香港插畫師','ILLUSTRATOR  /  HONG KONG'],
-['role','廣告插畫、角色設計與短片','Illustration, character design and short films'],
-['watchLabel','觀看影片','Watch the film'],['filmHeading','影片','Film'],
+['role','廣告插畫、角色設計與 AI 短片','Illustration, character design and AI short films'],
+['watchLabel','觀看 AI 短片','Watch the AI short'],['filmHeading','AI 短片','AI Short Films'],
 ['filmTitle','中秋與國慶賀辭','Mid-Autumn Festival and National Day Greetings'],
 ['filmCredit','香港中文大學 · 1 分 23 秒','The Chinese University of Hong Kong · 1:23'],
 ['original','查看 Irwin King 的 LinkedIn 原帖 ↗','View Irwin King’s post on LinkedIn ↗'],
@@ -70,9 +71,9 @@ const labels=[
 ['colour','彩稿','Colour'],['ink','線稿','Line drawing'],
 ['workHeading','插畫選輯','Selected Illustrations'],['aboutHeading','關於張汝軍','About Roger'],
 ['back','返回頁首 ↑','Back to top ↑'],
-['bio','我在香港畫插畫，也做短片。畫一幅跨頁，我喜歡在角落留一點細節，讓讀者第二次翻到這一頁時，還有新的發現。畫分鏡時，我想的卻是下一格可以省去甚麼。有時，人物只要轉一轉頭，故事就往前走了。','I’m Roger Cheung, an illustrator and filmmaker based in Hong Kong. When I draw a magazine spread, I like to leave something in a corner for the reader to find the second time around. With storyboards, I’m more interested in what I can leave out. Sometimes a turn of the head is enough to move the story along.']]
+['bio','我在香港畫插畫，也創作 AI 短片。畫一幅跨頁，我喜歡在角落留一點細節，讓讀者第二次翻到這一頁時，還有新的發現。畫分鏡時，我想的卻是下一格可以省去甚麼。有時，人物只要轉一轉頭，故事就往前走了。','I’m Roger Cheung, a Hong Kong illustrator. I also make AI short films. When I draw a magazine spread, I like to leave something in a corner for the reader to find the second time around. With storyboards, I’m more interested in what I can leave out. Sometimes a turn of the head is enough to move the story along.']]
 for(const [id,z,e] of labels)$(id).textContent=t(z,e)
-document.title=t('張汝軍｜插畫與影像','Roger Cheung | Illustration and Film')
+document.title=t('張汝軍｜插畫與 AI 短片','Roger Cheung | Illustration and AI Short Films')
 $('film').title=$('filmTitle').textContent
 for(const [id,z,e] of [['close','關閉','Close'],['prev','上一幅','Previous image'],['next','下一幅','Next image'],['lang','切換至英文','Switch to Traditional Chinese']])$(id).setAttribute('aria-label',t(z,e))
 $('jump').textContent=t('瀏覽插畫 ↓','View illustrations ↓')
