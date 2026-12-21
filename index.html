@@ -6,10 +6,25 @@
 @media(max-width:800px){header{height:66px}nav{gap:1.3em}#lang{padding-left:1em}main{display:flex;flex-direction:column;align-items:stretch;padding:32px 0}.intro{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 12px}small{grid-column:1/-1;margin-bottom:12px}h1{grid-row:2/4;font-size:clamp(52px,11vw,80px)}.name{margin:0;align-self:end}.desc{align-self:start;font-size:var(--xs)}.jump{display:none}figure{margin-top:24px}section{padding:28px 0}.row.heading{display:block}#tabs{margin-top:20px;gap:1.4em;flex-wrap:wrap}#grid{grid-template-columns:repeat(2,1fr);gap:24px 14px;margin-top:20px}#about{display:block}#bio{margin-top:22px;font-size:1em}dialog{padding:14px}#large{height:48vh}.card strong{font-size:1em}figcaption.row{gap:5px}.switch{gap:10px;flex-shrink:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-<header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
+<style>
+#video{display:grid;grid-template-columns:34% 66%;align-items:center}
+#video article{padding-right:2em}
+#video h3{font-size:1.18em;margin:1.6em 0 .45em;line-height:1.45}
+#video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#f5f4f1}
+#original{display:inline-block;color:var(--blue);margin-top:1.4em;border-bottom:1px solid}
+@media(max-width:800px){#video{grid-template-columns:1fr;gap:22px;padding:32px 0}#video article{padding:0}#video h3{margin-top:1em}nav{gap:clamp(10px,3.5vw,20px)}header{gap:8px}}
+</style>
+<header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#video" id="v">影像</a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
 <main><div class="intro"><small>ILLUSTRATOR &nbsp; / &nbsp; HONG KONG</small><h1>Roger<br><i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><a href="#work" class="jump" id="jump"></a></div>
 <figure><button id="cover"><img id="hero" src="art/a-004.jpg" alt="美林湖"></button><figcaption class="row"><span id="caption"></span><div class="switch"><button id="colour"></button><button id="ink"></button></div></figcaption></figure></main>
 <section id="work"><div class="row heading"><h2>Selected Works</h2><div id="tabs"></div></div><div id="grid"></div></section>
+<section id="video" aria-labelledby="filmHeading">
+<article><h2 id="filmHeading">影像作品</h2>
+<h3 id="filmTitle">香港中文大學｜中秋及國慶祝福</h3>
+<p class="sub" id="filmCredit">01:23 · Irwin King 於 LinkedIn 分享</p>
+<a id="original" href="https://lnkd.in/p/gwZCpezF" target="_blank" rel="noopener noreferrer">在 LinkedIn 觀看原片 ↗</a></article>
+<iframe id="film" loading="lazy" title="中秋及國慶祝福" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7509147994957484032?compact=1" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</section>
 <section id="about"><h2>About Roger</h2><p id="bio"></p></section>
 <footer><span>© Roger Cheung 張汝軍</span><a href="#top" id="back"></a></footer>
 <dialog id="modal" aria-labelledby="title"><div class="row"><b id="title"></b><button id="close" aria-label="Close">×</button></div><div class="viewer"><img id="large" alt=""></div><p id="detail"></p><div class="controls"><button id="prev" aria-label="Previous">←</button><span id="count"></span><button id="next" aria-label="Next">→</button></div></dialog>
@@ -31,6 +46,11 @@ const projects=[
 let en=0,filter=0,active=0,pos=0,line=0
 const t=(z,e)=>en?e:z
 function draw(){
+$('v').textContent=t('影像','Video')
+$('filmHeading').textContent=t('影像作品','Video Works')
+$('film').title=$('filmTitle').textContent=t('香港中文大學｜中秋及國慶祝福','CUHK Mid-Autumn Festival and National Day Greetings')
+$('filmCredit').textContent=t('01:23 · Irwin King 於 LinkedIn 分享','01:23 · Shared by Irwin King on LinkedIn')
+$('original').textContent=t('在 LinkedIn 觀看原片 ↗','Watch on LinkedIn ↗')
 for(const [id,z,e] of [['w','作品','Work'],['a','關於我','About'],['lang','EN','繁中'],['role','商業插畫師・角色設計','Commercial Illustration & Character Design'],['caption','美林湖  /  雜誌跨頁插畫','The Lakeside  /  Editorial illustration'],['colour','彩稿','Colour'],['ink','線稿','Line'],['back','回到頂部 ↑','Back to top ↑'],['bio','我是張汝軍，香港插畫師。我的創作從紙筆開始，再以數碼上色和後期處理完成。為雜誌畫跨頁插圖時，我喜歡把小故事藏在風景裏；畫廣告分鏡時，我會用連續的動作和表情，讓故事在幾個鏡頭之間展開。','I’m Roger Cheung, a Hong Kong illustrator. I start on paper and finish digitally. In magazine spreads, I like to tuck small stories into the landscape. In commercial storyboards, I use gestures and expressions to carry a story from one frame to the next.']])$(id).textContent=t(z,e)
 $('jump').innerHTML=t('瀏覽作品','Explore work')+'<span>↓</span>'
 document.documentElement.lang=t('zh-HK','en')
