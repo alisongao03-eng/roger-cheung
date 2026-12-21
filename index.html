@@ -27,9 +27,51 @@ html[lang="zh-HK"] #bio{max-width:29em;line-height:2}
 @media(max-width:385px){nav{font-size:12px}#v{font-size:inherit}#lang{padding-left:7px}.switch{gap:7px}}
 @media(max-width:360px){nav{gap:7px}header{gap:5px}.logo{font-size:29px}#lang{padding-left:6px}}
 </style>
+<style>
+html{--ink:#241e19;--blue:#913e28;--line:#d8d1c6;background:#faf8f3}
+body{width:89%;max-width:1480px}
+header{height:clamp(68px,9vh,88px)}nav{font-weight:500}
+main{grid-template-columns:49% 51%;padding:clamp(24px,4vh,52px) 0;align-items:stretch}
+.portrait{height:clamp(535px,80svh,900px);background:#493021;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.intro{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:3vh 2vw 3vh 2.5vw}
+#locationLabel{font:600 12px/1.5 Arial,sans-serif;letter-spacing:.16em;white-space:pre;margin-bottom:clamp(28px,5vh,60px);display:flex;align-items:center;gap:14px}
+#locationLabel:before{content:"";width:32px;height:1px;background:currentColor}
+h1{font:normal min(10.75vw,17svh,174px)/.86 Georgia,'Times New Roman',serif;letter-spacing:-.07em}
+h1 i{font-weight:400;letter-spacing:-.072em}
+.name{font-size:clamp(20px,1.8vw,30px);letter-spacing:.32em;margin:clamp(24px,4vh,50px) 0 12px;font-family:"Songti TC","Noto Serif CJK TC",serif}
+.desc{max-width:33ch;color:#544c44;line-height:1.55;font-size:clamp(15px,1.23vw,20px)}
+.actions{display:flex;gap:clamp(16px,2.1vw,38px);align-items:center;margin-top:clamp(24px,5vh,58px);white-space:nowrap;font-size:clamp(14px,1.05vw,17px)}
+#watch,.intro .jump{margin:0;display:flex;align-items:center}
+#watch{border-radius:2px;padding:14px 21px;gap:10px}
+#watch:hover{background:#682b19}#watch small{font-size:11px;font-weight:400}
+.intro .jump{padding:3px 0;border-color:#857265}
+#about{grid-template-columns:40% 54%;gap:6%;align-items:center}
+#bio{margin-top:28px;font-size:1.02em}
+#about figure{margin:0}#hero{mix-blend-mode:multiply}
+#video{padding-block:clamp(36px,6vw,94px)}
+@media(min-width:801px) and (max-width:1100px){
+ .intro{padding-left:0}#watch{padding:12px 13px}.actions{gap:15px}
+ .portrait{height:clamp(490px,62vw,680px)}
+}
+@media(max-width:800px){
+ body{width:90%}header{height:63px}main{display:flex;flex-direction:column;padding:0 0 24px}
+ .intro{padding:30px 0 24px;display:grid;grid-template-columns:1fr auto;gap:0}
+ #locationLabel{grid-column:1/-1;margin:0 0 16px;font-size:10px;gap:10px}
+ h1{grid-column:1/-1;grid-row:auto;font-size:clamp(42px,13.8vw,98px);line-height:1.03;white-space:nowrap}
+ h1 br{display:none}
+ .name{grid-row:3;grid-column:1/-1;font-size:18px;margin:13px 0 4px;letter-spacing:.24em}
+ .desc{grid-column:1/-1;font-size:14px;max-width:none;text-wrap:initial}
+ .actions{grid-column:1/-1;margin-top:19px;gap:21px;font-size:14px}
+ #watch{padding:12px 15px;gap:8px}#watch small{font-size:10px}
+ .portrait{height:auto;aspect-ratio:4/4.65;width:100%}
+ #about figure{margin-top:26px}#bio{margin-top:16px}
+}
+@media(max-width:370px){.actions{gap:14px;font-size:13px}#watch{padding:12px 10px}}
+</style>
 <header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#video" id="v">AI 短片</a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
-<main><div class="intro"><small id="locationLabel">香港插畫師</small><h1>Roger<br><i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><a id="watch" href="https://www.linkedin.com/posts/irwinking_cuhk-cuhk2026-aiineducation-ugcPost-7509147994957484032-Cz08/" target="_blank" rel="noopener noreferrer"><span id="watchLabel">觀看 AI 短片</span><small>01:23 ↗</small></a><a href="#work" class="jump" id="jump"></a></div>
-<figure><button id="cover"><img id="hero" src="art/a-004.jpg" alt="美林湖"></button><figcaption class="row"><span id="caption"></span><div class="switch"><button id="colour"></button><button id="ink"></button></div></figcaption></figure></main>
+<main><div class="intro"><small id="locationLabel">香港</small><h1>Roger<br> <i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><div class="actions"><a id="watch" href="https://www.linkedin.com/posts/irwinking_cuhk-cuhk2026-aiineducation-ugcPost-7509147994957484032-Cz08/" target="_blank" rel="noopener noreferrer"><span id="watchLabel">觀看 AI 短片</span><small>01:23 ↗</small></a><a href="#work" class="jump" id="jump"></a></div></div>
+<div class="portrait"><img src="roger-cheung.webp" width="1600" height="2400" fetchpriority="high" alt="Roger Cheung 張汝軍"></div></main>
 <section id="video" aria-labelledby="filmHeading">
 <article><h2 id="filmHeading">AI 短片</h2>
 <h3 id="filmTitle">中秋與國慶賀辭</h3>
@@ -38,7 +80,7 @@ html[lang="zh-HK"] #bio{max-width:29em;line-height:2}
 <iframe id="film" loading="lazy" title="中秋及國慶祝福" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7509147994957484032?compact=1" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
 </section>
 <section id="work"><div class="row heading"><h2 id="workHeading">插畫選輯</h2><div id="tabs"></div></div><div id="grid"></div></section>
-<section id="about"><h2 id="aboutHeading">關於張汝軍</h2><p id="bio"></p></section>
+<section id="about"><article><h2 id="aboutHeading">關於張汝軍</h2><p id="bio"></p></article><figure><button id="cover"><img id="hero" src="art/a-004.jpg" alt="美林湖"></button><figcaption class="row"><span id="caption"></span><div class="switch"><button id="colour"></button><button id="ink"></button></div></figcaption></figure></section>
 <footer><span>© Roger Cheung</span><a href="#top" id="back"></a></footer>
 <dialog id="modal" aria-labelledby="title"><div class="row"><b id="title"></b><button id="close" aria-label="Close">×</button></div><div class="viewer"><img id="large" alt=""></div><p id="detail"></p><div class="controls"><button id="prev" aria-label="Previous">←</button><span id="count"></span><button id="next" aria-label="Next">→</button></div></dialog>
 <script>
@@ -61,9 +103,9 @@ const t=(z,e)=>en?e:z
 function draw(){
 const labels=[
 ['v','AI 短片','AI Shorts'],['w','插畫','Illustration'],['a','關於','About'],['lang','EN','繁中'],
-['locationLabel','香港插畫師','ILLUSTRATOR  /  HONG KONG'],
-['role','廣告插畫、角色設計與 AI 短片','Illustration, character design and AI short films'],
-['watchLabel','觀看 AI 短片','Watch the AI short'],['filmHeading','AI 短片','AI Short Films'],
+['locationLabel','香港   /   視覺創作','HONG KONG   /   VISUAL ARTIST'],
+['role','廣告插畫、角色設計與 AI 短片','Illustration, character design and AI short films.'],
+['watchLabel','觀看 AI 短片','Watch AI short'],['filmHeading','AI 短片','AI Short Films'],
 ['filmTitle','中秋與國慶賀辭','Mid-Autumn Festival and National Day Greetings'],
 ['filmCredit','香港中文大學 · 1 分 23 秒','The Chinese University of Hong Kong · 1:23'],
 ['original','查看 Irwin King 的 LinkedIn 原帖 ↗','View Irwin King’s post on LinkedIn ↗'],
