@@ -13,11 +13,16 @@
 #video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#f5f4f1}
 #original{display:inline-block;color:var(--blue);margin-top:1.4em;border-bottom:1px solid}
 @media(max-width:800px){#video{grid-template-columns:1fr;gap:22px;padding:32px 0}#video article{padding:0}#video h3{margin-top:1em}nav{gap:clamp(10px,3.5vw,20px)}header{gap:8px}}
+#v{color:var(--blue);font-weight:700;white-space:nowrap}
+#watch{display:flex;width:fit-content;align-items:center;gap:10px;background:var(--blue);color:white;font-weight:600;padding:11px 18px;border-radius:4px;margin:22px 0 0}
+#watch:before{content:"";border-left:10px solid white;border-top:6px solid transparent;border-bottom:6px solid transparent}
+#watch:hover{background:#193780}#watch small{margin:0;color:white;font-size:12px;letter-spacing:.04em;font-weight:400}
+.intro .jump{margin-top:1.3em}
+@media(max-width:800px){#watch{grid-column:1/-1;margin-top:14px}#v{font-size:14px}nav{gap:12px}#lang{padding-left:10px}}
 </style>
-<header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#video" id="v">影像</a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
-<main><div class="intro"><small>ILLUSTRATOR &nbsp; / &nbsp; HONG KONG</small><h1>Roger<br><i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><a href="#work" class="jump" id="jump"></a></div>
+<header id="top"><a class="logo" href="#top" aria-label="Roger Cheung">RC<span class="dot">.</span></a><nav><a href="#work" id="w"></a><a href="#video" id="v">影片作品</a><a href="#about" id="a"></a><button id="lang">EN</button></nav></header>
+<main><div class="intro"><small>ILLUSTRATOR &nbsp; / &nbsp; HONG KONG</small><h1>Roger<br><i>Cheung</i></h1><p class="name">張汝軍</p><p class="desc" id="role"></p><a id="watch" href="https://www.linkedin.com/posts/irwinking_cuhk-cuhk2026-aiineducation-ugcPost-7509147994957484032-Cz08/" target="_blank" rel="noopener noreferrer"><span id="watchLabel">觀看影片</span><small>01:23 ↗</small></a><a href="#work" class="jump" id="jump"></a></div>
 <figure><button id="cover"><img id="hero" src="art/a-004.jpg" alt="美林湖"></button><figcaption class="row"><span id="caption"></span><div class="switch"><button id="colour"></button><button id="ink"></button></div></figcaption></figure></main>
-<section id="work"><div class="row heading"><h2>Selected Works</h2><div id="tabs"></div></div><div id="grid"></div></section>
 <section id="video" aria-labelledby="filmHeading">
 <article><h2 id="filmHeading">影像作品</h2>
 <h3 id="filmTitle">香港中文大學｜中秋及國慶祝福</h3>
@@ -25,6 +30,7 @@
 <a id="original" href="https://lnkd.in/p/gwZCpezF" target="_blank" rel="noopener noreferrer">在 LinkedIn 觀看原片 ↗</a></article>
 <iframe id="film" loading="lazy" title="中秋及國慶祝福" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7509147994957484032?compact=1" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
 </section>
+<section id="work"><div class="row heading"><h2>Selected Works</h2><div id="tabs"></div></div><div id="grid"></div></section>
 <section id="about"><h2>About Roger</h2><p id="bio"></p></section>
 <footer><span>© Roger Cheung 張汝軍</span><a href="#top" id="back"></a></footer>
 <dialog id="modal" aria-labelledby="title"><div class="row"><b id="title"></b><button id="close" aria-label="Close">×</button></div><div class="viewer"><img id="large" alt=""></div><p id="detail"></p><div class="controls"><button id="prev" aria-label="Previous">←</button><span id="count"></span><button id="next" aria-label="Next">→</button></div></dialog>
@@ -46,7 +52,8 @@ const projects=[
 let en=0,filter=0,active=0,pos=0,line=0
 const t=(z,e)=>en?e:z
 function draw(){
-$('v').textContent=t('影像','Video')
+$('v').textContent=t('影片作品','Video')
+$('watchLabel').textContent=t('觀看影片','Watch video')
 $('filmHeading').textContent=t('影像作品','Video Works')
 $('film').title=$('filmTitle').textContent=t('香港中文大學｜中秋及國慶祝福','CUHK Mid-Autumn Festival and National Day Greetings')
 $('filmCredit').textContent=t('01:23 · Irwin King 於 LinkedIn 分享','01:23 · Shared by Irwin King on LinkedIn')
